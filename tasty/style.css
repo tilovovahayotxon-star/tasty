@@ -1,0 +1,44 @@
+:root{--cream:#F7F8F2;--green:#315C3B;--mint:#E5F0E5;--dark:#193522}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--dark);font-family:Manrope,sans-serif;line-height:1.5}
+h1,h2{font-family:Fraunces,serif;line-height:1.15}h1{font-size:clamp(2.3rem,6vw,4.4rem);margin:.2em 0}a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 5%;background:#f7f8f2ee;backdrop-filter:blur(8px)}
+.logo{font:700 1.8rem Fraunces,serif}nav{display:flex;gap:20px}#menu{display:none}
+main{max-width:1240px;min-height:80vh;margin:auto;padding:24px;animation:in .4s}@keyframes in{from{opacity:0;transform:translateY(12px)}}
+button,input,select{font:inherit;color:inherit;border:1px solid var(--mint);border-radius:30px;padding:11px 18px;background:#fff}
+button,.btn{display:inline-block;cursor:pointer;background:var(--green);color:#fff;border:0;border-radius:30px;padding:11px 20px;font-weight:700;transition:.2s}
+button:hover,.btn:hover{background:var(--dark);transform:translateY(-2px)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0}
+.hero,.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.two{align-items:start}
+.hero>img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:20px solid var(--mint)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px}
+.card{background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 10px 30px #315c3b18;transition:.25s}.card:hover{transform:translateY(-6px)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.card div{padding:16px}.card h3{margin:0}
+.list{grid-template-columns:1fr}.list .card{display:grid;grid-template-columns:minmax(110px,220px) 1fr}
+.chip{background:var(--mint);padding:10px 18px;border-radius:30px}
+.item{display:flex;gap:12px;align-items:center;padding:12px;border-bottom:1px solid var(--mint)}input:checked+span{text-decoration:line-through;opacity:.5}
+.big{width:100%;border-radius:28px}footer{background:var(--dark);color:var(--mint);text-align:center;padding:36px;margin-top:48px}
+@media(max-width:850px){#menu{display:block}nav{display:none;width:100%;flex-direction:column}nav.open{display:flex}.hero,.two{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Light food-magazine look */
+body{background:#f4f5f2 radial-gradient(#dfe2dc 1px,transparent 1px) 0 0/22px 22px;font-family:Sora,sans-serif;color:#0d0f0d;overflow-x:hidden}
+h1,h2,.logo{font-family:Sora,sans-serif;letter-spacing:-.02em}
+header{background:#f4f5f2e8}
+nav{gap:36px;align-items:center;font-weight:600}
+nav a[aria-label=Search]{background:#000;width:42px;height:42px;border-radius:50%;display:grid;place-items:center}
+button,.btn{background:#2fb600}button:hover,.btn:hover{background:#238a00}
+.banner{position:relative;text-align:center;padding:30px 0 50px}
+.banner h1{max-width:850px;margin:0 auto}.banner .row{justify-content:center}
+.leaf{border-radius:4px 24px;padding:18px 28px;text-transform:uppercase}
+.plate{position:absolute;z-index:-1;border-radius:50%;object-fit:cover;border:14px solid #fff;box-shadow:0 20px 50px #0002}
+.plate.right{width:380px;height:380px;right:-300px;top:80px}.plate.left{width:240px;height:240px;left:-210px;top:200px}
+.dishes{grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:34px 42px;padding-right:18px}
+.card.dish{display:flex;flex-direction:row-reverse;align-items:center;overflow:visible;background:#fff7e6;border-radius:12px}
+.dish .thumb{flex:0 0 140px;margin-right:-24px}
+.card.dish img{width:140px;height:140px;aspect-ratio:1;border-radius:50%;border:8px solid #fff;box-shadow:0 12px 25px #0003}
+.card.dish .info{flex:1;min-width:0;padding:20px}.dish p{font-size:.8rem;font-weight:600}
+.go{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#2fb600;color:#fff}
+button.heart{background:none;color:#d62828;font-size:1.3rem;padding:0 10px}
+.list.dishes{grid-template-columns:1fr}
+footer{background:#0d0f0d;color:#fff}
+@media(max-width:850px){nav{gap:14px}.plate{display:none}}
